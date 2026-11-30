@@ -1,2 +1,6 @@
 User-agent: *
 Disallow: /.html$
+Disallow: /blog*
+Disallow: /topic*
+Disallow: /series*
+Disallow: /sort*
