@@ -7,6 +7,20 @@
   <description>Welcome to Abbey's Garden! Dig through my articles individually, by topic, or by series.</description>
   <copyright>© 2022 Abbey Perini. All rights reserved.</copyright>
   <item>
+    <title>#gitPanic - Current vs Incoming Changes</title>
+    <link>https://abbeyperini.com/blog.html?blog=gitPanic-11</link>
+    <description>During my talk on [restoring lost work in git](https://dev.to/abbeyperini/gitpanic-removing-and-restoring-work-ioi) at TechBash, I got some great questions about resolving conflicts. As a result, I realized people find current changes vs incoming changes very confusing. I am people.</description>
+    <pubDate>2026-10-27T05:00:00.000Z</pubDate>
+    <author>Abbey Perini</author>
+  </item>
+  <item>
+    <title>State Management in Front-end Web Development: Mutators</title>
+    <link>https://abbeyperini.com/blog.html?blog=state-3</link>
+    <description>Libraries like Valtio and Pinia for Vue use a mutator pattern instead of the actions, dispatch, and reducers pattern.</description>
+    <pubDate>2025-08-19T04:00:00.000Z</pubDate>
+    <author>Abbey Perini</author>
+  </item>
+  <item>
     <title>Surviving Cancer Doesn't Suck</title>
     <link>https://abbeyperini.com/blog.html?blog=surviving-cancer</link>
     <description>My post-treatment recovery has been a period of joy, connection, and rest.</description>
